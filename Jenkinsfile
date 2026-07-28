@@ -3,12 +3,6 @@ pipeline {
 
     stages {
 
-        stage('Checkout') {
-            steps {
-                git 'https://github.com/amitgupta7061/jenkins'
-            }
-        }
-
         stage('Build') {
             steps {
                 sh 'mvn clean package'
@@ -32,6 +26,5 @@ pipeline {
                 sh 'docker push amitgupta7061/spring-app:v1'
             }
         }
-
     }
 }
