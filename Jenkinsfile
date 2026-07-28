@@ -5,7 +5,7 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git 'https://github.com/<username>/<repository>.git'
+                git 'https://github.com/amitgupta7061/jenkins'
             }
         }
 
@@ -23,13 +23,13 @@ pipeline {
 
         stage('Docker Build') {
             steps {
-                sh 'docker build -t <dockerhub-username>/spring-app:v1 .'
+                sh 'docker build -t amitgupta7061/spring-app:v1 .'
             }
         }
 
         stage('Docker Push') {
             steps {
-                sh 'docker push <dockerhub-username>/spring-app:v1'
+                sh 'docker push amitgupta7061/spring-app:v1'
             }
         }
 
