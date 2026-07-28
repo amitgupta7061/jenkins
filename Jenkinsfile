@@ -5,6 +5,9 @@ pipeline {
 
         stage('Build') {
             steps {
+                sh 'echo $PATH'
+                sh 'which mvn'
+                sh 'mvn -version'
                 sh 'mvn clean package'
             }
         }
